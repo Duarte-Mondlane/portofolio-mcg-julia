@@ -295,7 +295,8 @@
 
           <p class="section-text">
             Selecção dos trabalhos desenvolvidos na disciplina de Multimédia e Computação Gráfica,
-            reunindo peça gráfica, render final e visualização 3D interactiva.
+            reunindo peça gráfica, render final, visualização 3D interactiva e experiências
+            audiovisuais produzidas ao longo da disciplina.
           </p>
         </div>
 
@@ -372,6 +373,71 @@
               <span class="project-status">3D interactivo</span>
               <h3>Modelo 3D Interactivo</h3>
               <p>Modelo GLB da cadeira, permitindo visualizar a peça em 3D com rotação, zoom e controlo de câmera.</p>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-frame project-frame-model project-frame-model-cube">
+              <model-viewer
+                class="project-model-viewer project-model-viewer-cube"
+                src="assets/CUBO.glb"
+                alt="Cubo 3D interactivo desenvolvido para a disciplina"
+                camera-controls
+                auto-rotate
+                shadow-intensity="1.15"
+                exposure="1.08"
+                environment-image="neutral"
+                interaction-prompt="none"
+                loading="lazy"
+                camera-orbit="35deg 72deg 2.7m"
+                field-of-view="28deg"
+              ></model-viewer>
+            </div>
+
+            <div class="project-copy">
+              <span class="project-status">3D interactivo</span>
+              <h3>Cubo 3D Interactivo</h3>
+              <p>Exploração tridimensional com <code>&lt;model-viewer&gt;</code>, permitindo observar o cubo com rotação automática, controlo livre de câmera e iluminação equilibrada.</p>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-frame project-frame-video">
+              <video
+                class="project-media project-media-video"
+                controls
+                preload="metadata"
+                playsinline
+              >
+                <source src="assets/2d.mp4" type="video/mp4">
+                O seu navegador não suporta a reprodução deste vídeo.
+              </video>
+            </div>
+
+            <div class="project-copy">
+              <span class="project-status">Animação 2D</span>
+              <h3>Animação 2D</h3>
+              <p>Animação desenvolvida para demonstrar movimento, composição visual e criatividade em Multimédia e Computação Gráfica.</p>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-frame project-frame-video project-frame-video-featured">
+              <video
+                class="project-media project-media-video"
+                controls
+                preload="metadata"
+                playsinline
+              >
+                <source src="assets/VIDEO.mp4" type="video/mp4">
+                O seu navegador não suporta a reprodução deste vídeo.
+              </video>
+            </div>
+
+            <div class="project-copy">
+              <span class="project-status">Produção audiovisual</span>
+              <h3>Vídeo MCG</h3>
+              <p>Produção audiovisual integrada ao portfólio para apresentar trabalhos desenvolvidos durante a disciplina.</p>
             </div>
           </article>
         </div>

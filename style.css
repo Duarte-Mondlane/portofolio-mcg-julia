@@ -896,6 +896,7 @@ button {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1.2rem;
+  align-items: stretch;
 }
 
 .project-card {
@@ -942,6 +943,33 @@ button {
     linear-gradient(180deg, rgba(255, 252, 248, 0.95), rgba(240, 232, 224, 0.88));
 }
 
+.project-frame-model-cube {
+  min-height: 290px;
+  background:
+    radial-gradient(circle at 18% 16%, rgba(236, 79, 145, 0.18), transparent 30%),
+    radial-gradient(circle at 82% 18%, rgba(31, 95, 209, 0.16), transparent 22%),
+    radial-gradient(circle at 50% 100%, rgba(197, 163, 116, 0.22), transparent 42%),
+    linear-gradient(180deg, rgba(255, 253, 250, 0.98), rgba(239, 233, 226, 0.92));
+}
+
+.project-frame-video {
+  min-height: 290px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(circle at 14% 14%, rgba(236, 79, 145, 0.14), transparent 28%),
+    radial-gradient(circle at 86% 16%, rgba(31, 95, 209, 0.1), transparent 22%),
+    linear-gradient(180deg, rgba(255, 252, 248, 0.96), rgba(244, 237, 230, 0.9));
+}
+
+.project-frame-video-featured {
+  background:
+    radial-gradient(circle at 16% 16%, rgba(236, 79, 145, 0.18), transparent 30%),
+    radial-gradient(circle at 84% 18%, rgba(97, 98, 70, 0.16), transparent 24%),
+    linear-gradient(135deg, rgba(255, 252, 248, 0.98), rgba(239, 232, 224, 0.9));
+}
+
 .project-media-link {
   display: block;
   width: 100%;
@@ -975,6 +1003,13 @@ button {
   object-position: center;
 }
 
+.project-media-video {
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: center;
+  background: linear-gradient(180deg, rgba(38, 22, 29, 0.08), rgba(38, 22, 29, 0.18));
+}
+
 .project-card:hover .project-media,
 .project-media-link:hover .project-media {
   transform: scale(1.025);
@@ -992,6 +1027,13 @@ button {
     radial-gradient(circle at 22% 18%, rgba(236, 79, 145, 0.12), transparent 32%),
     linear-gradient(180deg, rgba(255, 255, 255, 0.96), rgba(237, 230, 222, 0.92));
   --poster-color: transparent;
+}
+
+.project-model-viewer-cube {
+  min-height: 324px;
+  background:
+    radial-gradient(circle at 50% 24%, rgba(255, 255, 255, 0.94), rgba(255, 255, 255, 0.7) 28%, transparent 56%),
+    linear-gradient(180deg, rgba(255, 252, 248, 0.98), rgba(235, 228, 220, 0.92));
 }
 
 .project-copy {
@@ -1396,8 +1438,17 @@ button {
     min-height: 232px;
   }
 
+  .project-frame-model-cube,
+  .project-frame-video {
+    min-height: 252px;
+  }
+
   .project-model-viewer {
     min-height: 280px;
+  }
+
+  .project-model-viewer-cube {
+    min-height: 290px;
   }
 
   .footer-content,
@@ -1436,6 +1487,11 @@ button {
     min-height: 204px;
   }
 
+  .project-frame-model-cube,
+  .project-frame-video {
+    min-height: 220px;
+  }
+
   .portrait-stage {
     width: min(100%, 292px);
     padding: 0.5rem;
@@ -1469,6 +1525,11 @@ button {
 
   .portrait-badge {
     font-size: 0.72rem;
+  }
+
+  .project-model-viewer,
+  .project-model-viewer-cube {
+    min-height: 248px;
   }
 }
 
